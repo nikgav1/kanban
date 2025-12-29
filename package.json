@@ -1,0 +1,15 @@
+{
+  "name": "kanban",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently 'cd frontend && bun dev' 'cd backend && bun dev'"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
