@@ -6,7 +6,10 @@
     "dev": "bun run --watch src/index.ts"
   },
   "dependencies": {
-    "elysia": "latest"
+    "@elysiajs/cors": "^1.4.1",
+    "@socket.io/bun-engine": "^0.1.0",
+    "elysia": "^1.4.19",
+    "socket.io": "^4.8.3"
   },
   "devDependencies": {
     "bun-types": "latest"
